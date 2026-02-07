@@ -1,36 +1,32 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Web Agency Website
 
-## Getting Started
+This repository contains the official website for our digital agency. It highlights our services, achievements, mission, and portfolio while providing a clear path for clients to connect with us.
 
-First, run the development server:
+## About Us
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+We are a digital agency focused on building modern, scalable, and user-focused digital products. From websites to mobile applications and UI/UX design, we help businesses turn ideas into reliable solutions that drive growth.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Services
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- **Web Development** – High-performance, responsive, and scalable websites
+- **App Development** – Modern mobile and web applications built for real users
+- **UI/UX Design** – Clean, intuitive, and conversion-focused designs
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Features
 
-## Learn More
+- Fully responsive design
+- Achievement and statistics section
+- About, Mission, and Story sections
+- Contact and inquiry flow
+- Optimized for performance and accessibility
 
-To learn more about Next.js, take a look at the following resources:
+## Tech Stack
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- **Framework:** Next.js (App Router)
+- **Language:** TypeScript
+- **UI:** React
+- **Styling:** Tailwind CSS
+- **Little Animations:** GSAP
+- **Icons:** React Icons
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Project Structure
